@@ -10,7 +10,7 @@ pipeline {
         stage('Deploy to Staging') {
             steps {
                 sh """
-                    rsync -av --exclude='Jenkinsfile' ${WORKSPACE}/ ${USERNAME}@${STAGING_SERVER}:/var/www/
+                    rsync -av --exclude='Jenkinsfile' ${WORKSPACE}/ ${USERNAME}@${STAGING_SERVER}:/home/esha
                 """
             }
         }
